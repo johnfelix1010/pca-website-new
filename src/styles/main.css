@@ -1,0 +1,63 @@
+/* General body styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header styles */
+header {
+    background: #1565c0;
+    color: #fff;
+    padding: 0;
+}
+
+/* Main content styles */
+main {
+    padding: 30px 10px;
+    min-height: 70vh;
+}
+
+/* Footer styles */
+footer {
+    background: #1565c0;
+    color: #fff;
+    text-align: center;
+    padding: 16px 0;
+    margin-top: 40px;
+    font-size: 1em;
+}
+
+/* Section headings */
+h1, h2 {
+    color: #1565c0;
+}
+
+/* Dummy image and media placeholders */
+div[style*="background:#e0e0e0"], div[style*="background:#bdbdbd"] {
+    font-size: 1.1em;
+    color: #333;
+}
+
+/* Table styles */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #bdbdbd;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background: #1976d2;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background: #f4f4f4;
+}

@@ -1,0 +1,28 @@
+.navbar-tabs {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background: #1565c0;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-tabs > li {
+    margin: 0 15px;
+}
+
+.navbar-tabs > li > a {
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 28px;
+    display: block;
+    font-weight: bold;
+    border-radius: 4px 4px 0 0;
+    background: transparent;
+    transition: background 0.2s;
+}
+
+.navbar-tabs > li > a:hover,
+.navbar-tabs > li > a.active {
+    background: #1976d2;
+}
